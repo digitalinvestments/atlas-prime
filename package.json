@@ -1,0 +1,1 @@
+{"name":"atlas-prime","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","typecheck":"tsc --noEmit"},"dependencies":{"@supabase/supabase-js":"^2.45.0"},"devDependencies":{"typescript":"^5.5.0","@types/node":"^22.0.0"}}
